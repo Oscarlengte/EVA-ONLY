@@ -1,0 +1,32 @@
+# Python / virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# PyInstaller build outputs
+build/
+dist/
+
+# Logs & archives
+*.log
+*.zip
+
+# Personal saves
+saves/
+
+# Dev-only scripts with local paths
+scripts/
+
+# User custom BGM audio files (keep README.txt)
+music_custom/*.mp3
+music_custom/*.ogg
+music_custom/*.wav
+music_custom/*.flac
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
